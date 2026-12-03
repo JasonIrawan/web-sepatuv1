@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneakers Store</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h2>SNEAKERS<span>STORE</span></h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#produk">Products</a>
+            <a href="#keranjang">Cart 🛒 <span id="jumlah">0</span></a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div>
+            <p>NEW COLLECTION 2026</p>
+            <h1>Step Into<br> Your Style.</h1>
+            <p>Temukan sneakers favoritmu dengan gaya terbaik.</p>
+            <a href="#produk" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <main id="produk">
+        <h2>Our Sneakers</h2>
+
+        <input type="text" id="search" placeholder="Cari sneakers...">
+
+        <div class="products" id="products"></div>
+    </main>
+
+    <section id="keranjang">
+        <h2>Keranjang Belanja</h2>
+        <div id="cart"></div>
+        <h3>Total: <span id="total">Rp0</span></h3>
+    </section>
+
+    <footer>
+        <p>© 2026 Sneakers Store | All Rights Reserved</p>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chat-widget">
+        <button id="chat-toggle" onclick="toggleChat()" title="Chat dengan kami">
+            <span id="chat-icon">💬</span>
+        </button>
+
+        <div id="chat-panel">
+            <div id="chat-header">
+                <div class="chat-header-info">
+                    <span class="chat-avatar">🤖</span>
+                    <div>
+                        <strong>Sneakers Assistant</strong>
+                        <small>Powered by AI</small>
+                    </div>
+                </div>
+                <button id="chat-close" onclick="toggleChat()">✕</button>
+            </div>
+
+            <div id="chat-messages">
+                <div class="chat-bubble bot">
+                    Halo! Saya asisten Sneakers Store. Ada yang bisa saya bantu? 👟
+                </div>
+            </div>
+
+            <div id="chat-input-area">
+                <input type="text" id="chat-input" placeholder="Ketik pesan..." onkeydown="handleChatKey(event)">
+                <button id="chat-send" onclick="sendMessage()">➤</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
